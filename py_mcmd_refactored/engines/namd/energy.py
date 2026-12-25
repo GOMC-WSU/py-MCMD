@@ -43,8 +43,8 @@ def _extract_titles_and_rows(
     lines: Iterable[str],
     default_titles: Iterable[str],
 ) -> Tuple[List[str], List[List[float]]]:
-    """
-    Parse ETITLE/ENERGY sections:
+    """Parse ETITLE/ENERGY sections:
+    
       - First ETITLE line → titles (kept as tokens, including 'ETITLE:')
       - All ENERGY lines → numeric rows; insert NaN at col0 to align with titles
     Parse ETITLE/ENERGY sections into aligned title and numeric rows.
