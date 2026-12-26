@@ -178,6 +178,7 @@ def _compute_run_paths_and_read_pdb_lines(
     Build placeholder replacements and load the PDB lines used to parse CRYST1.
 
     Returns:
+    
       (replacements: dict[str,str], pdb_lines: list[str])
 
     Keys in replacements:
