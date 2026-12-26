@@ -270,6 +270,7 @@ class FifoStore:
             self._impl = LegacyFifoStore(**kwargs)
 
     def __getattr__(self, name):
+        """Delegate missing attribute lookups to the underlying store."""
         return getattr(self._impl, name)
 
 
