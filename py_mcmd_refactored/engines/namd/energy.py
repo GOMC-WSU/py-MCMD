@@ -49,7 +49,7 @@ def _extract_titles_and_rows(
       - All ENERGY lines → numeric rows; insert NaN at col0 to align with titles
     Parse ETITLE/ENERGY sections into aligned title and numeric rows.
     Backward-compatible façade returning the legacy 9-tuple.
-    Raises:
+    Raises
     ---------
       ValueError if no ENERGY lines found.
     """
