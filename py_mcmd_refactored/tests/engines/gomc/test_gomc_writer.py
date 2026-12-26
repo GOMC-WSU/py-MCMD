@@ -29,8 +29,7 @@ def _build_parameters_block(
 
 # --- make XSC reader resilient to both token layouts (1,5,9) and (1,4,7) ---
 def _read_last_xsc_dims(xsc_path: Path) -> Tuple[float, float, float]:
-    """
-    Read the last line of an XSC file.
+    """Read the last line of an XSC file.
     Primary layout (legacy): tokens [1]=Lx, [5]=Ly, [9]=Lz
     Fallback layout (observed in tests): tokens [1]=Lx, [4]=Ly, [7]=Lz
     """
