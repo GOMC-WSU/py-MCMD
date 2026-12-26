@@ -102,8 +102,7 @@ class StepResources:
 
 
 class ManagedArtifactStore:
-    """
-    Tmpfs-backed managed output store.
+    """Tmpfs-backed managed output store.
 
     Public API intentionally stays close to the previous FIFO abstraction:
       - prepare_step(engine, step_id)
