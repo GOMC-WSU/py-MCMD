@@ -121,7 +121,6 @@ def test_metrics_single_row_edge_case():
         lrc_last,
         vpe_list,
         vpe_first,
-        vpe_last,
     ) = res
 
     assert te_list == [2.5]
