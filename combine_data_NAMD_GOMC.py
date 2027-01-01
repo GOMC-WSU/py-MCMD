@@ -731,7 +731,7 @@ def get_gomc_dist_data(read_gomc_box_0_dist_file, current_dist_dict):
     """
 
     # create the combined distribution dictionary
-    for i, line in enumerate(read_gomc_box_0_dist_file):
+    for line in read_gomc_box_0_dist_file:
         split_line = line.split()
         new_key = split_line[0]
         new_value = split_line[1]
